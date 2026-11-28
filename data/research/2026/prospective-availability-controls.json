@@ -1822,6 +1822,97 @@
       },
       "availabilityModelVersion": "AVAILABILITY_V1 + AVAILABILITY_V2_CALIBRATED",
       "status": "PENDING_OUTCOME"
+    },
+    {
+      "round": 37,
+      "captureId": "pre-match-2026-r37-primary-20261128204602-4cac862d",
+      "capturedAt": "2026-11-28T20:46:02.071Z",
+      "deadline": "2026-11-28T23:59:00.000Z",
+      "coverage": {
+        "totalPlayers": 783,
+        "playersWithStatus": 243,
+        "playersWithProbableFlag": 243,
+        "playersWithDoubtFlag": 243,
+        "playersWithInjuryFlag": 243,
+        "playersWithSuspensionFlag": 243,
+        "playersWithStarterFlag": 0,
+        "percentages": {
+          "status": 0.310345,
+          "probableFlag": 0.310345,
+          "doubtFlag": 0.310345,
+          "injuryFlag": 0.310345,
+          "suspensionFlag": 0.310345,
+          "starterFlag": 0
+        },
+        "byPosition": {
+          "zag": {
+            "totalPlayers": 124,
+            "playersWithStatus": 48,
+            "playersWithProbableFlag": 48,
+            "playersWithDoubtFlag": 48,
+            "playersWithInjuryFlag": 48,
+            "playersWithSuspensionFlag": 48,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.387097
+          },
+          "gol": {
+            "totalPlayers": 86,
+            "playersWithStatus": 17,
+            "playersWithProbableFlag": 17,
+            "playersWithDoubtFlag": 17,
+            "playersWithInjuryFlag": 17,
+            "playersWithSuspensionFlag": 17,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.197674
+          },
+          "tec": {
+            "totalPlayers": 20,
+            "playersWithStatus": 14,
+            "playersWithProbableFlag": 14,
+            "playersWithDoubtFlag": 14,
+            "playersWithInjuryFlag": 14,
+            "playersWithSuspensionFlag": 14,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.7
+          },
+          "ata": {
+            "totalPlayers": 195,
+            "playersWithStatus": 56,
+            "playersWithProbableFlag": 56,
+            "playersWithDoubtFlag": 56,
+            "playersWithInjuryFlag": 56,
+            "playersWithSuspensionFlag": 56,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.287179
+          },
+          "lat": {
+            "totalPlayers": 127,
+            "playersWithStatus": 39,
+            "playersWithProbableFlag": 39,
+            "playersWithDoubtFlag": 39,
+            "playersWithInjuryFlag": 39,
+            "playersWithSuspensionFlag": 39,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.307087
+          },
+          "mei": {
+            "totalPlayers": 231,
+            "playersWithStatus": 69,
+            "playersWithProbableFlag": 69,
+            "playersWithDoubtFlag": 69,
+            "playersWithInjuryFlag": 69,
+            "playersWithSuspensionFlag": 69,
+            "playersWithStarterFlag": 0,
+            "statusCoverage": 0.298701
+          }
+        },
+        "warnings": [
+          "LOW_STATUS_COVERAGE",
+          "STARTER_FLAG_UNAVAILABLE"
+        ]
+      },
+      "availabilityModelVersion": "AVAILABILITY_V1 + AVAILABILITY_V2_CALIBRATED",
+      "status": "PENDING_OUTCOME"
     }
   ]
 }
