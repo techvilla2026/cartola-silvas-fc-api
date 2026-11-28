@@ -130,6 +130,22 @@
       "closingChanged": false,
       "summary": "Mudanca relevante detectada.",
       "executionId": "exec-20261128164523417-5a55f0f5"
+    },
+    {
+      "previousSnapshotId": "live-2026-r37-20261128164523-661388cc",
+      "currentSnapshotId": "live-2026-r37-20261128224253-9e4a8214",
+      "capturedAt": "2026-11-28T22:42:53.628Z",
+      "changedPlayers": 24,
+      "statusChanges": 24,
+      "priceChanges": 0,
+      "predictionChanges": 0,
+      "idealTeamChanged": false,
+      "captainChanged": false,
+      "viceChanged": false,
+      "matchChanges": 0,
+      "closingChanged": false,
+      "summary": "Mudanca relevante detectada.",
+      "executionId": "exec-20261128224253627-203f04e6"
     }
   ]
 }
