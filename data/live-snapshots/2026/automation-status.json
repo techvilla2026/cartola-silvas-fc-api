@@ -1,7 +1,7 @@
 {
   "schemaVersion": "live-snapshot-automation-status/v1",
-  "executionId": "exec-20261129033631671-ac9c1e18",
-  "lastRunAt": "2026-11-29T03:36:33.541Z",
+  "executionId": "exec-20261129213811351-31ff993a",
+  "lastRunAt": "2026-11-29T21:38:12.907Z",
   "result": "SKIPPED",
   "reason": "MARKET_CLOSED",
   "requestedReason": null,
@@ -12,7 +12,7 @@
   "auditStatus": null,
   "nextRecommendedCheckAt": null,
   "marketClosingAt": "2026-11-28T23:59:00.000Z",
-  "secondsToClosing": -13052,
+  "secondsToClosing": -77952,
   "scheduleWindow": {
     "name": "CLOSED",
     "intervalSeconds": null,
@@ -20,8 +20,8 @@
   },
   "capturePriority": "NONE",
   "changeSummary": {
-    "changedPlayers": 4,
-    "statusChanges": 4,
+    "changedPlayers": 54,
+    "statusChanges": 54,
     "priceChanges": 0,
     "predictionChanges": 0,
     "idealTeamChanged": true,
@@ -32,7 +32,7 @@
     "centralChanged": true
   },
   "previousSnapshotId": "live-2026-r37-20261128224253-9e4a8214",
-  "currentFingerprint": "d8966d1c53463cb9b1ab5f5c1100e227d826f465f7c914404c42213883a1f2b8",
+  "currentFingerprint": "862ad3a386cc2468d7499a213988566d69daff66e7ce803c29ec045857f73912",
   "previousFingerprint": "a69bf0426552c431f4124101e2ff9057bb2da1c3adb6256405a62ff1d3c64fab",
   "staleLockRecovered": false,
   "lockReleased": true,
@@ -41,6 +41,6 @@
   "dryRun": false,
   "failureCount": 0,
   "consecutiveFailureCount": 0,
-  "lastSuccessfulRunAt": "2026-11-29T03:36:33.541Z",
+  "lastSuccessfulRunAt": "2026-11-29T21:38:12.907Z",
   "lastFailureAt": null
 }
