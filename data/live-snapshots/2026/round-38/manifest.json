@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "live-pre-round-snapshot-manifest/v1",
+  "season": 2026,
+  "round": 38,
+  "totalSnapshots": 1,
+  "validPreRoundSnapshots": 1,
+  "firstSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+  "lastSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+  "lastValidPreRoundSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+  "snapshots": [
+    {
+      "snapshotId": "live-2026-r38-20261130150601-2e664c30",
+      "capturedAt": "2026-11-30T15:06:01.303Z",
+      "round": 38,
+      "capturePhase": "PRE_MARKET_CLOSE",
+      "isValidPreRoundSnapshot": true,
+      "contentHash": "5dc9309fa0b99b9eeef566b37c656ad4b1ad5ae55208d0aec2c8903b6655be97"
+    }
+  ],
+  "firstValidSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+  "finalPreCloseSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+  "finalPreCloseCapturedAt": "2026-11-30T15:06:01.303Z",
+  "finalPreCloseDistanceToClosingSeconds": 206578,
+  "finalCaptureQuality": "EARLIER_VALID_FALLBACK",
+  "updatedAt": "2026-11-30T15:06:03.196Z"
+}
