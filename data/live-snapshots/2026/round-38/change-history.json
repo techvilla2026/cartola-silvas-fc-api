@@ -2,5 +2,22 @@
   "schemaVersion": "live-snapshot-change-history/v1",
   "season": 2026,
   "round": 38,
-  "changes": []
+  "changes": [
+    {
+      "previousSnapshotId": "live-2026-r38-20261130150601-2e664c30",
+      "currentSnapshotId": "live-2026-r38-20261201054219-1226abf6",
+      "capturedAt": "2026-12-01T05:42:19.061Z",
+      "changedPlayers": 7,
+      "statusChanges": 7,
+      "priceChanges": 0,
+      "predictionChanges": 0,
+      "idealTeamChanged": false,
+      "captainChanged": false,
+      "viceChanged": false,
+      "matchChanges": 0,
+      "closingChanged": false,
+      "summary": "Mudanca relevante detectada.",
+      "executionId": "exec-20261201054219061-dfc15752"
+    }
+  ]
 }
