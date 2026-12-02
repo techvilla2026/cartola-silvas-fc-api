@@ -2,11 +2,11 @@
   "schemaVersion": "live-pre-round-snapshot-manifest/v1",
   "season": 2026,
   "round": 38,
-  "totalSnapshots": 2,
-  "validPreRoundSnapshots": 2,
+  "totalSnapshots": 3,
+  "validPreRoundSnapshots": 3,
   "firstSnapshotId": "live-2026-r38-20261130150601-2e664c30",
-  "lastSnapshotId": "live-2026-r38-20261201054219-1226abf6",
-  "lastValidPreRoundSnapshotId": "live-2026-r38-20261201054219-1226abf6",
+  "lastSnapshotId": "live-2026-r38-20261202015228-25af15a1",
+  "lastValidPreRoundSnapshotId": "live-2026-r38-20261202015228-25af15a1",
   "snapshots": [
     {
       "snapshotId": "live-2026-r38-20261130150601-2e664c30",
@@ -23,12 +23,20 @@
       "capturePhase": "PRE_MARKET_CLOSE",
       "isValidPreRoundSnapshot": true,
       "contentHash": "1c5ff4a95128d2562392966049ed56c3d9abd27acff2d736ac4f7d602f94f6f1"
+    },
+    {
+      "snapshotId": "live-2026-r38-20261202015228-25af15a1",
+      "capturedAt": "2026-12-02T01:52:28.226Z",
+      "round": 38,
+      "capturePhase": "PRE_MARKET_CLOSE",
+      "isValidPreRoundSnapshot": true,
+      "contentHash": "5e634ef63795bb4fe9167f8b219723478f07d1c3d463d9e51c54917202f6f9ba"
     }
   ],
   "firstValidSnapshotId": "live-2026-r38-20261130150601-2e664c30",
-  "finalPreCloseSnapshotId": "live-2026-r38-20261201054219-1226abf6",
-  "finalPreCloseCapturedAt": "2026-12-01T05:42:19.061Z",
-  "finalPreCloseDistanceToClosingSeconds": 154000,
+  "finalPreCloseSnapshotId": "live-2026-r38-20261202015228-25af15a1",
+  "finalPreCloseCapturedAt": "2026-12-02T01:52:28.226Z",
+  "finalPreCloseDistanceToClosingSeconds": 81391,
   "finalCaptureQuality": "EARLIER_VALID_FALLBACK",
-  "updatedAt": "2026-12-01T05:42:21.060Z"
+  "updatedAt": "2026-12-02T01:52:30.299Z"
 }
